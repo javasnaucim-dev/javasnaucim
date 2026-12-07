@@ -134,10 +134,10 @@ const sk: Dictionary = {
   intro: {
     ariaLabel: 'Predstavenie dopravy',
     label: 'Doprava',
-    modeTrailers: 'Prívesy',
+    modeTrailers: 'Návesy',
     title: 'Univerzálna nákladná cestná doprava',
     text:
-      'Zabezpečujeme celovozové prepravy (FTL), dokládky a profesionálne ťahanie návesov aj prívesov pre špedície a výrobných partnerov v rámci SR a celej EÚ. K dispozícii máme moderný Mega ťahač MAN TGX 18.520 Euro 6e s výškovo nastaviteľnou točňou a zadným ťažným zariadením – bez obmedzenia zapriahneme Mega aj Standard návesy.',
+      'Zabezpečujeme celovozové prepravy (FTL), dokládky a profesionálne ťahanie návesov pre špedície a výrobných partnerov v rámci SR a celej EÚ. K dispozícii máme moderný Mega ťahač MAN TGX 18.520 Euro 6e s výškovo nastaviteľnou točňou a zadným ťažným zariadením – bez obmedzenia zapriahneme Mega aj Standard návesy.',
   },
   services: {
     label: 'Ponuka',
@@ -300,10 +300,10 @@ const en: Dictionary = {
   intro: {
     ariaLabel: 'Transport overview',
     label: 'Freight',
-    modeTrailers: 'Trailers',
+    modeTrailers: 'Semi-trailers',
     title: 'Universal road freight transport',
     text:
-      'We provide full-truck-load (FTL) shipments, groupage and professional tractor services for semi-trailers and trailers for forwarders and manufacturing partners across Slovakia and the EU. Our modern Mega tractor MAN TGX 18.520 Euro 6e features a height-adjustable fifth wheel and a rear coupling device – we couple Mega and Standard semi-trailers without restriction.',
+      'We provide full-truck-load (FTL) shipments, groupage and professional tractor services for semi-trailers for forwarders and manufacturing partners across Slovakia and the EU. Our modern Mega tractor MAN TGX 18.520 Euro 6e features a height-adjustable fifth wheel and a rear coupling device – we couple Mega and Standard semi-trailers without restriction.',
   },
   services: {
     label: 'Offer',
@@ -466,10 +466,10 @@ const de: Dictionary = {
   intro: {
     ariaLabel: 'Transportüberblick',
     label: 'Transport',
-    modeTrailers: 'Anhänger',
+    modeTrailers: 'Sattelauflieger',
     title: 'Universeller Straßengüterverkehr',
     text:
-      'Wir übernehmen Komplettladungen (FTL), Teilladungen sowie professionelles Ziehen von Sattelaufliegern und Anhängern für Speditionen und Industriepartner in der Slowakei und in der gesamten EU. Zur Verfügung steht eine moderne Mega-Zugmaschine MAN TGX 18.520 Euro 6e mit höhenverstellbarer Sattelplatte und hinterer Anhängevorrichtung – Mega- und Standard-Sattelauflieger kuppeln wir ohne Einschränkung.',
+      'Wir übernehmen Komplettladungen (FTL), Teilladungen sowie professionelles Ziehen von Sattelaufliegern für Speditionen und Industriepartner in der Slowakei und in der gesamten EU. Zur Verfügung steht eine moderne Mega-Zugmaschine MAN TGX 18.520 Euro 6e mit höhenverstellbarer Sattelplatte und hinterer Anhängevorrichtung – Mega- und Standard-Sattelauflieger kuppeln wir ohne Einschränkung.',
   },
   services: {
     label: 'Angebot',
