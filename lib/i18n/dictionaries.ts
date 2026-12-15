@@ -236,9 +236,9 @@ const sk: Dictionary = {
     download: 'Stiahnuť PDF',
     moreInfo: 'Viac informácií na stránke',
     moreInfoLinkLabel: '/prepravny-poriadok',
-    cmrTitle: 'Poistenie CMR (PDF)',
+    cmrTitle: 'Poistenie CMR',
     cmrText:
-      'Poistný certifikát Union poisťovne – poistenie zodpovednosti vnútroštátneho a medzinárodného cestného dopravcu (CMR).',
+      'Poistný certifikát – poistenie zodpovednosti vnútroštátneho a medzinárodného cestného dopravcu (CMR).',
     cmrLink: 'Otvoriť PDF',
   },
   contact: {
@@ -418,9 +418,9 @@ const en: Dictionary = {
     download: 'Download PDF',
     moreInfo: 'More information on the page',
     moreInfoLinkLabel: '/prepravny-poriadok',
-    cmrTitle: 'CMR insurance certificate (PDF)',
+    cmrTitle: 'CMR insurance certificate',
     cmrText:
-      'Union insurance certificate for national and international road carrier liability (CMR).',
+      'Insurance certificate for national and international road carrier liability (CMR).',
     cmrLink: 'Open PDF',
   },
   contact: {
@@ -600,9 +600,9 @@ const de: Dictionary = {
     download: 'PDF herunterladen',
     moreInfo: 'Weitere Informationen auf der Seite',
     moreInfoLinkLabel: '/prepravny-poriadok',
-    cmrTitle: 'CMR-Versicherungsnachweis (PDF)',
+    cmrTitle: 'CMR-Versicherungsnachweis',
     cmrText:
-      'Versicherungszertifikat der Union zur Haftung des inländischen und internationalen Straßenfrachtführers (CMR).',
+      'Versicherungszertifikat zur Haftung des inländischen und internationalen Straßenfrachtführers (CMR).',
     cmrLink: 'PDF öffnen',
   },
   contact: {
