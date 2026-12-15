@@ -105,24 +105,28 @@ export default function HomePage({
             <p className="section-lead">{dict.fleet.lead}</p>
             <div className="fleet__layout">
               <div className="fleet__photos">
-                <figure>
-                  <Image
-                    src="/images/trucks/man-side-wide.jpg"
-                    alt={dict.fleet.photoSideAlt}
-                    width={1800}
-                    height={1200}
-                    sizes="(max-width: 900px) 100vw, 50vw"
-                  />
-                </figure>
-                <figure>
-                  <Image
-                    src="/images/trucks/man-front.jpg"
-                    alt={dict.fleet.photoFrontAlt}
-                    width={2250}
-                    height={3000}
-                    sizes="(max-width: 900px) 100vw, 50vw"
-                  />
-                </figure>
+                {dict.fleet.photos.map((photo, index) => (
+                  <figure
+                    key={photo.src}
+                    className={
+                      index === 0
+                        ? 'fleet__photos-item fleet__photos-item--featured'
+                        : 'fleet__photos-item'
+                    }
+                  >
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      width={1200}
+                      height={1600}
+                      sizes={
+                        index === 0
+                          ? '(max-width: 900px) 100vw, 50vw'
+                          : '(max-width: 900px) 50vw, 25vw'
+                      }
+                    />
+                  </figure>
+                ))}
               </div>
               <ul className="fleet__list">
                 {dict.fleet.items.map((item) => (
@@ -174,19 +178,34 @@ export default function HomePage({
             <h2 id="poriadok-title" className="section-title">
               {dict.rules.title}
             </h2>
-            <div className="rules__box">
-              <p>{dict.rules.text}</p>
-              <a
-                className="btn btn-ghost"
-                href="/docs/prepravny-poriadok.pdf"
-                download
-              >
-                {dict.rules.download}
-              </a>
-              <span className="rules__note">
-                {dict.rules.moreInfo}{' '}
-                <Link href={rulesHref}>{dict.rules.moreInfoLinkLabel}</Link>.
-              </span>
+            <div className="rules__docs">
+              <div className="rules__box">
+                <h3 className="rules__doc-title">{dict.rules.title}</h3>
+                <p>{dict.rules.text}</p>
+                <a
+                  className="btn btn-ghost"
+                  href="/docs/prepravny-poriadok.pdf"
+                  download
+                >
+                  {dict.rules.download}
+                </a>
+                <span className="rules__note">
+                  {dict.rules.moreInfo}{' '}
+                  <Link href={rulesHref}>{dict.rules.moreInfoLinkLabel}</Link>.
+                </span>
+              </div>
+              <div className="rules__box">
+                <h3 className="rules__doc-title">{dict.rules.cmrTitle}</h3>
+                <p>{dict.rules.cmrText}</p>
+                <a
+                  className="btn btn-ghost"
+                  href="/docs/cmr-poistenie.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {dict.rules.cmrLink}
+                </a>
+              </div>
             </div>
           </div>
         </section>
