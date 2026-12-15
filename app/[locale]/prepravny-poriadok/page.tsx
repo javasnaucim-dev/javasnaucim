@@ -39,19 +39,33 @@ export default function PrepravnyPoriadokPage({
         </p>
         <span className="section-label">{dict.rules.label}</span>
         <h1 className="section-title">{dict.rules.title}</h1>
-        <div className="rules__box">
-          <p>{dict.rulesPage.text}</p>
-          <a
-            className="btn btn-ghost"
-            href="/docs/prepravny-poriadok.pdf"
-            download
-          >
-            {dict.rules.download}
-          </a>
-          <span className="rules__note">
-            JA VÁS NAUČÍM s. r. o. · IČO 57904499 · Sládkovičova 1965/7, 093 02
-            Hencovce
-          </span>
+        <div className="rules__docs">
+          <div className="rules__box">
+            <p>{dict.rulesPage.text}</p>
+            <a
+              className="btn btn-ghost"
+              href="/docs/prepravny-poriadok.pdf"
+              download
+            >
+              {dict.rules.download}
+            </a>
+            <span className="rules__note">
+              JA VÁS NAUČÍM s. r. o. · IČO 57904499 · Sládkovičova 1965/7, 093 02
+              Hencovce
+            </span>
+          </div>
+          <div className="rules__box">
+            <h2 className="rules__doc-title">{dict.rules.cmrTitle}</h2>
+            <p>{dict.rules.cmrText}</p>
+            <a
+              className="btn btn-ghost"
+              href="/docs/cmr-poistenie.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {dict.rules.cmrLink}
+            </a>
+          </div>
         </div>
       </div>
     </main>

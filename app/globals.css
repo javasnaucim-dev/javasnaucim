@@ -524,15 +524,25 @@ button {
 
 .fleet__photos {
   display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.85rem;
 }
 
-.fleet__photos figure {
+.fleet__photos-item {
+  position: relative;
   overflow: hidden;
+  margin: 0;
   background: var(--bg-soft);
+  aspect-ratio: 3 / 4;
+}
+
+.fleet__photos-item--featured {
+  grid-column: 1 / -1;
 }
 
 .fleet__photos img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -541,14 +551,6 @@ button {
 
 .fleet__photos figure:hover img {
   transform: scale(1.03);
-}
-
-.fleet__photos figure:first-child {
-  aspect-ratio: 16 / 10;
-}
-
-.fleet__photos figure:nth-child(2) {
-  aspect-ratio: 16 / 11;
 }
 
 .fleet__list {
@@ -627,13 +629,29 @@ button {
   background: var(--bg-raised);
 }
 
-.rules__box {
+.rules__docs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
   margin-top: 1.75rem;
+}
+
+.rules__box {
   padding: clamp(1.5rem, 3vw, 2.25rem);
   border: 1px solid var(--line);
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent),
     var(--bg-soft);
+}
+
+.rules__doc-title {
+  margin: 0 0 0.85rem;
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.25;
 }
 
 .rules__box p {
@@ -826,7 +844,8 @@ button {
   .intro__grid,
   .fleet__layout,
   .contact__layout,
-  .pillars {
+  .pillars,
+  .rules__docs {
     grid-template-columns: 1fr;
   }
 

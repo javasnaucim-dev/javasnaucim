@@ -40,8 +40,7 @@ export type Dictionary = {
     label: string
     title: string
     lead: string
-    photoSideAlt: string
-    photoFrontAlt: string
+    photos: Array<{ src: string; alt: string }>
     items: Array<{ label: string; value: string }>
   }
   education: {
@@ -58,6 +57,9 @@ export type Dictionary = {
     download: string
     moreInfo: string
     moreInfoLinkLabel: string
+    cmrTitle: string
+    cmrText: string
+    cmrLink: string
   }
   contact: {
     label: string
@@ -160,8 +162,20 @@ const sk: Dictionary = {
     title: 'Vozový park',
     lead:
       'MAN TGX 18.520 Mega s výbavou pre európsku prax – od točne po telematiku.',
-    photoSideAlt: 'MAN TGX 18.520 – bočný pohľad na kabínu',
-    photoFrontAlt: 'MAN TGX – pohľad spredu',
+    photos: [
+      {
+        src: '/images/trucks/man-front-three-quarter-a.jpg',
+        alt: 'Biely ťahač MAN TGX – predný trojštvrtinový pohľad na odstavnej ploche',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-b.jpg',
+        alt: 'MAN TGX 18.520 – predný pohľad zľava pri žltom stĺpiku',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-c.jpg',
+        alt: 'Ťahač MAN TGX spredu – biely ťahač pred budovou STK',
+      },
+    ],
     items: [
       {
         label: 'Ťahač',
@@ -222,6 +236,10 @@ const sk: Dictionary = {
     download: 'Stiahnuť PDF',
     moreInfo: 'Viac informácií na stránke',
     moreInfoLinkLabel: '/prepravny-poriadok',
+    cmrTitle: 'Poistenie CMR (PDF)',
+    cmrText:
+      'Poistný certifikát Union poisťovne – poistenie zodpovednosti vnútroštátneho a medzinárodného cestného dopravcu (CMR).',
+    cmrLink: 'Otvoriť PDF',
   },
   contact: {
     label: 'Spojenie',
@@ -326,8 +344,20 @@ const en: Dictionary = {
     title: 'Fleet',
     lead:
       'MAN TGX 18.520 Mega equipped for European operations – from the fifth wheel to telematics.',
-    photoSideAlt: 'MAN TGX 18.520 – side view of the cab',
-    photoFrontAlt: 'MAN TGX – front view',
+    photos: [
+      {
+        src: '/images/trucks/man-front-three-quarter-a.jpg',
+        alt: 'White MAN TGX tractor unit – front three-quarter view on the yard',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-b.jpg',
+        alt: 'MAN TGX 18.520 – front view from the left beside a yellow post',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-c.jpg',
+        alt: 'MAN TGX tractor from the front – white tractor near an STK building',
+      },
+    ],
     items: [
       {
         label: 'Tractor unit',
@@ -388,6 +418,10 @@ const en: Dictionary = {
     download: 'Download PDF',
     moreInfo: 'More information on the page',
     moreInfoLinkLabel: '/prepravny-poriadok',
+    cmrTitle: 'CMR insurance certificate (PDF)',
+    cmrText:
+      'Union insurance certificate for national and international road carrier liability (CMR).',
+    cmrLink: 'Open PDF',
   },
   contact: {
     label: 'Get in touch',
@@ -492,8 +526,20 @@ const de: Dictionary = {
     title: 'Fuhrpark',
     lead:
       'MAN TGX 18.520 Mega mit Ausstattung für den europäischen Einsatz – von der Sattelplatte bis zur Telematik.',
-    photoSideAlt: 'MAN TGX 18.520 – Seitenansicht der Kabine',
-    photoFrontAlt: 'MAN TGX – Frontansicht',
+    photos: [
+      {
+        src: '/images/trucks/man-front-three-quarter-a.jpg',
+        alt: 'Weiße MAN-TGX-Zugmaschine – frontale Dreiviertelansicht auf dem Hof',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-b.jpg',
+        alt: 'MAN TGX 18.520 – Frontansicht von links neben gelbem Pfosten',
+      },
+      {
+        src: '/images/trucks/man-front-three-quarter-c.jpg',
+        alt: 'MAN-TGX-Zugmaschine von vorn – weiße Zugmaschine vor STK-Gebäude',
+      },
+    ],
     items: [
       {
         label: 'Zugmaschine',
@@ -554,6 +600,10 @@ const de: Dictionary = {
     download: 'PDF herunterladen',
     moreInfo: 'Weitere Informationen auf der Seite',
     moreInfoLinkLabel: '/prepravny-poriadok',
+    cmrTitle: 'CMR-Versicherungsnachweis (PDF)',
+    cmrText:
+      'Versicherungszertifikat der Union zur Haftung des inländischen und internationalen Straßenfrachtführers (CMR).',
+    cmrLink: 'PDF öffnen',
   },
   contact: {
     label: 'Kontaktaufnahme',
