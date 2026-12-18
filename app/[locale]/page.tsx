@@ -206,6 +206,18 @@ export default function HomePage({
                   {dict.rules.cmrLink}
                 </a>
               </div>
+              <div className="rules__box">
+                <h3 className="rules__doc-title">{dict.rules.euLicenseTitle}</h3>
+                <p>{dict.rules.euLicenseText}</p>
+                <a
+                  className="btn btn-ghost"
+                  href="/docs/europska-licencia.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {dict.rules.euLicenseLink}
+                </a>
+              </div>
             </div>
           </div>
         </section>

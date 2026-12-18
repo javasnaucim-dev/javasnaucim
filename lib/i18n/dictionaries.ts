@@ -60,6 +60,9 @@ export type Dictionary = {
     cmrTitle: string
     cmrText: string
     cmrLink: string
+    euLicenseTitle: string
+    euLicenseText: string
+    euLicenseLink: string
   }
   contact: {
     label: string
@@ -240,6 +243,10 @@ const sk: Dictionary = {
     cmrText:
       'Poistný certifikát – poistenie zodpovednosti vnútroštátneho a medzinárodného cestného dopravcu (CMR).',
     cmrLink: 'Otvoriť PDF',
+    euLicenseTitle: 'Európska licencia',
+    euLicenseText:
+      'Licencia Európskeho spoločenstva na medzinárodnú prepravu tovaru po ceste v prenájme alebo za úhradu (nariadenie ES č. 1072/2009).',
+    euLicenseLink: 'Otvoriť PDF',
   },
   contact: {
     label: 'Spojenie',
@@ -422,6 +429,10 @@ const en: Dictionary = {
     cmrText:
       'Insurance certificate for national and international road carrier liability (CMR).',
     cmrLink: 'Open PDF',
+    euLicenseTitle: 'European Community licence',
+    euLicenseText:
+      'Community licence for the international carriage of goods by road for hire or reward (Regulation (EC) No 1072/2009).',
+    euLicenseLink: 'Open PDF',
   },
   contact: {
     label: 'Get in touch',
@@ -604,6 +615,10 @@ const de: Dictionary = {
     cmrText:
       'Versicherungszertifikat zur Haftung des inländischen und internationalen Straßenfrachtführers (CMR).',
     cmrLink: 'PDF öffnen',
+    euLicenseTitle: 'Gemeinschaftslizenz',
+    euLicenseText:
+      'Gemeinschaftslizenz für den internationalen Güterkraftverkehr gegen Entgelt (Verordnung (EG) Nr. 1072/2009).',
+    euLicenseLink: 'PDF öffnen',
   },
   contact: {
     label: 'Kontaktaufnahme',

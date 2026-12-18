@@ -66,6 +66,18 @@ export default function PrepravnyPoriadokPage({
               {dict.rules.cmrLink}
             </a>
           </div>
+          <div className="rules__box">
+            <h2 className="rules__doc-title">{dict.rules.euLicenseTitle}</h2>
+            <p>{dict.rules.euLicenseText}</p>
+            <a
+              className="btn btn-ghost"
+              href="/docs/europska-licencia.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {dict.rules.euLicenseLink}
+            </a>
+          </div>
         </div>
       </div>
     </main>
